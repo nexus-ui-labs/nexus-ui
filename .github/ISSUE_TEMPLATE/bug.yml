@@ -1,0 +1,19 @@
+name: Something is broken
+description: A component or icon that does not work as it should
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Which component or icon?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Browser, and versions of React, Tailwind CSS and Framer Motion

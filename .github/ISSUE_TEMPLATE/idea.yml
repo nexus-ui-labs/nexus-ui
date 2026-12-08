@@ -1,0 +1,9 @@
+name: An idea
+description: A component, icon or option you would like
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and where would you use it?
+    validations:
+      required: true
